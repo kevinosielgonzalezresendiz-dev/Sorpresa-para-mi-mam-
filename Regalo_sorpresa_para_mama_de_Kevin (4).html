@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#291624"><title>Un regalo para mamá — Kevin ♥</title>
+<style>
+:root{--bg:#291624;--plum:#51283f;--rose:#d88d9b;--cream:#fff6e9;--gold:#e8c78e;--ink:#593b48}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 8%,#8c4b60,#51283f 43%,#21121f);color:var(--cream);font-family:Georgia,serif;overflow-x:hidden}
+button{font:inherit;cursor:pointer}.stars{position:fixed;inset:0;pointer-events:none;overflow:hidden}.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff0c9;box-shadow:0 0 9px 2px #ffe4b877;animation:twinkle var(--t) infinite ease-in-out;animation-delay:var(--d)}
+@keyframes twinkle{50%{opacity:1;transform:scale(1.7)}0%,100%{opacity:.15}}.aurora{position:fixed;inset:-20%;pointer-events:none;background:radial-gradient(ellipse at 20% 20%,#a34f6b33,transparent 38%),radial-gradient(ellipse at 80% 70%,#d99d8d24,transparent 40%);filter:blur(25px)}
+.music{position:fixed;z-index:40;right:13px;top:13px;border:1px solid #e8c78e88;border-radius:30px;background:#2c1828dd;color:#ffefdf;padding:11px 14px;font:12px Arial;backdrop-filter:blur(8px)}
+.hero{position:relative;z-index:1;min-height:100svh;display:grid;place-items:center;padding:75px 18px 45px;text-align:center}.inner{width:min(100%,670px)}
+.kicker{font:10px Arial;letter-spacing:.32em;text-transform:uppercase;color:#e9cda9}
+h1{font-size:clamp(42px,10vw,76px);line-height:1.02;font-weight:400;margin:22px 0 15px;text-shadow:0 7px 35px #100812}h1 em{color:#f2c3c9}
+.intro{max-width:460px;margin:auto;color:#f6e4dc;font-size:17px;line-height:1.8}.orn{color:var(--gold);letter-spacing:.4em;margin:23px 0;font-size:18px}
+.envelope-zone{height:205px;display:grid;place-items:center}.envelope{position:relative;width:260px;height:172px;cursor:pointer;filter:drop-shadow(0 22px 25px #10081299);perspective:900px}
+.backenv{position:absolute;inset:0;background:#c98e91;border-radius:5px}.letterpeek{position:absolute;left:13px;right:13px;bottom:8px;height:137px;background:#fff8ec;z-index:1;transition:transform 1s .2s}
+.leftenv{position:absolute;inset:0;background:#e8c9b9;clip-path:polygon(0 0,51% 54%,0 100%);z-index:3}.rightenv{position:absolute;inset:0;background:#d9aaa6;clip-path:polygon(100% 0,49% 54%,100% 100%);z-index:3}.bottomenv{position:absolute;inset:0;background:#d4a09d;clip-path:polygon(0 100%,50% 45%,100% 100%);z-index:4}.flap{position:absolute;inset:0;background:linear-gradient(145deg,#f7e3d3,#dca9a4);clip-path:polygon(0 0,100% 0,50% 60%);transform-origin:top;transition:transform .9s;z-index:5}.seal{position:absolute;left:50%;top:55%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#c16e80,#803b55);border:1px solid #f8d9c1;color:#fff0e6;font-size:21px;z-index:6;transition:opacity .35s}
+.envelope.open .flap{transform:rotateX(180deg);z-index:0}.envelope.open .letterpeek{transform:translateY(-82px)}.envelope.open .seal{opacity:0}
+.primary,.secondary{border:1px solid #f1d3a8;border-radius:40px;padding:15px 25px;background:linear-gradient(135deg,#f6dfc9,#ddaeb1);color:#542c40;font:bold 11px Arial;letter-spacing:.12em;text-transform:uppercase;box-shadow:0 9px 28px #120a1566;transition:transform .2s}.primary:active,.secondary:active{transform:scale(.97)}.hint{font:10px Arial;letter-spacing:.18em;color:#eacfd0;margin:18px 0 0}.tiny{font-size:12px;color:#e7c7c4;margin-top:15px}
+.modal{position:fixed;inset:0;z-index:30;display:none;overflow-y:auto;background:#1d101cef;backdrop-filter:blur(11px);padding:24px 13px 48px}.modal.show{display:block;animation:fade .45s}
+.paper{position:relative;width:min(100%,700px);margin:18px auto;background:linear-gradient(135deg,#fffaf2,#f6e9dc);color:var(--ink);padding:clamp(28px,6vw,60px);box-shadow:0 25px 90px #080509cc;animation:paperin .8s}
+.paper:before{content:"";position:absolute;inset:12px;border:1px solid #d9bb9b;pointer-events:none}.papertop{text-align:center;font:10px Arial;letter-spacing:.28em;text-transform:uppercase;color:#a36a76}
+.paper h2{text-align:center;color:#914f63;font-size:clamp(35px,8vw,49px);font-weight:400;margin:22px 0 8px}.papersub{text-align:center;color:#a77c75;font-style:italic;margin:0 0 30px}
+.copy{font-size:clamp(16px,2.6vw,18px);line-height:1.92}.copy p{margin:0 0 19px}.quote{margin:28px 0;padding:20px 13px;border-block:1px solid #d9bb9b;text-align:center;color:#914f63;font-size:clamp(18px,4vw,23px);line-height:1.65;font-style:italic}
+.signature{font-size:21px;color:#914f63;font-style:italic;margin-top:26px}.close{text-align:center;margin:20px auto}.secondary{background:transparent;color:#fff0e4;box-shadow:none}
+.surprise{width:min(100%,620px);margin:24px auto;text-align:center}.card{border:1px solid #e9c58c66;border-radius:20px;background:linear-gradient(145deg,#563047aa,#321d31dd);padding:27px 20px;box-shadow:0 15px 50px #13091466}.gift{font-size:48px;animation:bob 2.5s infinite}.card h3{font-weight:400;font-size:clamp(27px,6vw,39px);margin:10px 0;color:#f4d3ce}.card p{line-height:1.75;color:#f4e1d8;max-width:440px;margin:8px auto}.garden{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin:22px auto}.flower{border:0;background:transparent;font-size:32px;filter:drop-shadow(0 0 8px #f4c7b8aa)}#message{min-height:50px;color:#f6dfd4;line-height:1.65;font-style:italic}
+.final{font-size:clamp(29px,7vw,46px);line-height:1.15;color:#f2c4c8;margin:35px 0 12px}.finalsub{color:#e9d4c9;font-size:17px;font-style:italic;line-height:1.6}
+.float{position:fixed;z-index:5;bottom:-30px;pointer-events:none;animation:up var(--dur) linear forwards;color:#f5cbd0;text-shadow:0 0 12px #f8c6d477}
+@keyframes up{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes paperin{from{opacity:0;transform:translateY(25px) scale(.98)}to{opacity:1;transform:none}}@keyframes bob{50%{transform:translateY(-8px) rotate(3deg)}}
+@media(max-width:430px){.intro{font-size:16px}.envelope{transform:scale(.92)}.paper{padding:29px 24px}.paper:before{inset:8px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style></head><body>
+<div class="stars" id="stars"></div><div class="aurora"></div>
+<button class="music" id="music" aria-pressed="false">♫ <span id="musiclabel">Activar música</span></button>
+<main class="hero"><div class="inner">
+<div class="kicker">Una pequeña sorpresa para alguien inmensa</div>
+<h1>Para ti,<br><em>mamá</em> ♥</h1>
+<p class="intro">Preparé algo que viene de mi corazón.<br>Porque hay personas que merecen mucho más que un simple “te quiero”.</p>
+<div class="orn">✧　❀　✧</div>
+<div class="envelope-zone"><div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Abrir el sobre">
+<div class="backenv"></div><div class="letterpeek"></div><div class="leftenv"></div><div class="rightenv"></div><div class="bottomenv"></div><div class="flap"></div><div class="seal">♥</div></div></div>
+<button class="primary" id="open">Abrir mi regalo</button><div class="hint">TOCA EL SOBRE O EL BOTÓN PARA COMENZAR</div><div class="tiny">Hecho con muchísimo amor, para la mejor mamá.</div>
+</div></main>
+<section class="modal" id="letter" aria-hidden="true"><article class="paper">
+<div class="papertop">Una carta escrita desde el corazón · Para mamá</div><h2>Querida mamá</h2><p class="papersub">Hay sentimientos que merecen quedarse escritos para siempre.</p>
+<div class="copy">
+<p>No sé si exista una forma perfecta de empezar esta carta, porque cuando se trata de ti siento que ninguna palabra alcanza. Pero hoy quiero detenerme un momento y decirte algo que quizá no te digo tantas veces como debería: <strong>te amo muchísimo y me siento muy afortunado de tenerte como mamá.</strong></p>
+<p>Gracias por cada consejo, por cada palabra que me ha ayudado a entender la vida y por enseñarme, incluso sin darte cuenta, a ser una mejor persona. Gracias por tus abrazos y tus besos, porque a veces un abrazo tuyo puede decirme mucho más que miles de palabras.</p>
+<p>Gracias por cuidarme, por preocuparte por mí, por preguntarme cómo estoy y por estar pendiente de tantas cosas. Sé que muchas veces haces más de lo que alcanzo a notar; que detrás de cada detalle hay tiempo, esfuerzo, cansancio y sacrificios. Quiero que sepas que valoro todo eso, incluso aquello que no siempre sé cómo agradecer.</p>
+<p>Mamá, eres una de las personas más importantes de mi vida. Tu cariño me da fuerza, tus enseñanzas me acompañan y saber que cuento contigo me da una tranquilidad que no cambiaría por nada. Para mí, hogar no es solamente un lugar: también es tu voz, tus abrazos y ese amor que me has dado desde siempre.</p>
+<p>Perdóname si algunas veces me cuesta expresar lo que siento, si no encuentro las palabras correctas o si no demuestro todo lo que te quiero. Nunca quisiera que confundieras mi silencio con falta de amor. Te llevo conmigo en cada paso y agradezco muchísimo tenerte a mi lado.</p>
+<div class="quote">«Las palabras nunca me van a alcanzar para explicarte lo muchísimo que te amo, mamá. Si pudiera regalarte algo, te regalaría la oportunidad de verte a través de mis ojos, para que entendieras lo maravillosa que eres para mí».</div>
+<p>Ojalá pudieras mirarte un instante desde mi corazón para reconocer lo valiosa que eres. Ojalá pudieras sentir todo el orgullo, la admiración y el agradecimiento que tengo por ti. Mereces que la vida te devuelva en felicidad todo el amor que tantas veces has entregado.</p>
+<p>Quiero que sepas que siempre voy a valorar tus consejos, tus enseñanzas, tus cuidados y cada momento que compartimos. No importa cuánto crezca ni a dónde me lleve la vida: siempre voy a estar agradecido por ser tu hijo y por tener una mamá como tú.</p>
+<p>Gracias por ser tú. Gracias por no dejar de quererme, por acompañarme y por hacer tanto por mí. Te amo más de lo que estas líneas pueden explicar.</p>
+</div>
+<div class="signature">Con todo mi amor,<br>tu hijo, Kevin. ♥</div>
+<div class="close"><button class="primary" id="more">Hay algo más para ti ✨</button></div>
+</article></section>
+<section class="modal" id="surprise" aria-hidden="true"><div class="surprise">
+<div class="card"><div class="gift">🎁</div><div class="kicker">Una última cosita, mamá</div><h3>Un jardín de palabras bonitas</h3><p>Toqué estas florecitas para que cada una te entregue un recordatorio de lo especial que eres.</p>
+<div class="garden">
+<button class="flower" data-msg="Eres una persona maravillosa y me siento muy orgulloso de ser tu hijo.">🌷</button>
+<button class="flower" data-msg="Tus abrazos siempre serán uno de mis lugares favoritos en el mundo.">🌸</button>
+<button class="flower" data-msg="Gracias por cada esfuerzo, incluso por los que nadie ve. Yo los valoro.">🌼</button>
+<button class="flower" data-msg="Nunca dudes de cuánto te amo ni del lugar tan grande que tienes en mi corazón.">🌹</button>
+<button class="flower" data-msg="Deseo que la vida te regale tanta alegría como la que tú has traído a la mía.">🌺</button>
+</div><div id="message" aria-live="polite">Elige una flor para descubrir tu mensaje ♥</div></div>
+<div class="final">TE AMO INFINITAMENTE,<br>MAMÁ. ♥</div><div class="finalsub">Gracias por ser mi hogar,<br>mi apoyo y mi mayor bendición.</div><div class="orn">✧　❀　♥　❀　✧</div>
+<button class="secondary" id="again">Volver a leer mi carta</button></div></section>
+<script>
+(()=>{const $=id=>document.getElementById(id);
+for(let i=0;i<75;i++){let s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.setProperty('--t',(2+Math.random()*4)+'s');s.style.setProperty('--d',Math.random()*4+'s');$('stars').appendChild(s)}
+function hearts(n){let a=['♡','♥','✧','✿'];for(let i=0;i<n;i++){let h=document.createElement('span');h.className='float';h.textContent=a[Math.floor(Math.random()*a.length)];h.style.left=Math.random()*100+'vw';h.style.fontSize=14+Math.random()*17+'px';h.style.setProperty('--dur',(7+Math.random()*7)+'s');document.body.appendChild(h);setTimeout(()=>h.remove(),15000)}}
+setInterval(()=>hearts(2),2600);
+let stage=0;function openLetter(){if(stage!==0)return;stage=1;$('envelope').classList.add('open');$('open').textContent='Abriendo tu sorpresa…';hearts(18);setTimeout(()=>{$('letter').classList.add('show');$('letter').setAttribute('aria-hidden','false');$('letter').scrollTop=0},750)}
+$('envelope').addEventListener('click',openLetter);$('envelope').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}});$('open').addEventListener('click',openLetter);
+$('more').addEventListener('click',()=>{$('letter').classList.remove('show');$('letter').setAttribute('aria-hidden','true');$('surprise').classList.add('show');$('surprise').setAttribute('aria-hidden','false');$('surprise').scrollTop=0;stage=2;hearts(25)});
+$('again').addEventListener('click',()=>{$('surprise').classList.remove('show');$('surprise').setAttribute('aria-hidden','true');$('letter').classList.add('show');$('letter').setAttribute('aria-hidden','false');$('letter').scrollTop=0;stage=1});
+document.querySelectorAll('.flower').forEach(b=>b.addEventListener('click',()=>{$('message').textContent=b.dataset.msg;hearts(5)}));
+// Piano original sintetizado aquí mismo; nunca se activa sin pulsar el botón.
+let ctx=null,playing=false,loop=null,index=0;const notes=[261.63,329.63,392,329.63,293.66,349.23,440,349.23,261.63,329.63,392,523.25,440,392,329.63,293.66];
+function piano(f,d){let t=ctx.currentTime,o=ctx.createOscillator(),g=ctx.createGain(),o2=ctx.createOscillator(),g2=ctx.createGain();o.type='sine';o.frequency.value=f;o2.type='sine';o2.frequency.value=f*2;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.055,t+.035);g.gain.exponentialRampToValueAtTime(.0001,t+d);g2.gain.setValueAtTime(.0001,t);g2.gain.exponentialRampToValueAtTime(.009,t+.04);g2.gain.exponentialRampToValueAtTime(.0001,t+d*.6);o.connect(g);o2.connect(g2);g.connect(ctx.destination);g2.connect(ctx.destination);o.start(t);o2.start(t);o.stop(t+d);o2.stop(t+d*.65)}
+$('music').addEventListener('click',async()=>{let AC=window.AudioContext||window.webkitAudioContext;if(!playing){if(!AC){$('musiclabel').textContent='Audio no disponible';return}ctx=ctx||new AC();if(ctx.state==='suspended')await ctx.resume();playing=true;piano(196,1.2);loop=setInterval(()=>{piano(notes[index%notes.length],1.05);if(index%4===0)piano(notes[(index+2)%notes.length]/2,1.2);index++},900);$('musiclabel').textContent='Pausar música';$('music').setAttribute('aria-pressed','true')}else{playing=false;clearInterval(loop);$('musiclabel').textContent='Activar música';$('music').setAttribute('aria-pressed','false')}});
+})();
+</script></body></html>
